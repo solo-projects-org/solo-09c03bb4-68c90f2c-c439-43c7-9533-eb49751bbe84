@@ -1,0 +1,12 @@
+{
+  "points": [
+    {"level": 100, "measured": 1000, "weight": 5, "approved": true},
+    {"level": 120, "measured": 1400, "weight": 2, "approved": false},
+    {"level": 140, "measured": 1300, "weight": 1, "approved": false},
+    {"level": 160, "measured": 2100, "weight": 3, "approved": false},
+    {"level": 180, "measured": 2600, "weight": 4, "approved": true},
+    {"level": 200, "measured": 3300, "weight": 2, "approved": false},
+    {"level": 220, "measured": 3000, "weight": 1, "approved": false},
+    {"level": 240, "measured": 4200, "weight": 2, "approved": false}
+  ]
+}

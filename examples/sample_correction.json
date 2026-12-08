@@ -1,0 +1,6 @@
+{
+  "corrections": [
+    {"level": 140, "measured": 1700, "weight": 4, "approved": false},
+    {"level": 160, "measured": 2100, "weight": 3, "approved": true}
+  ]
+}
